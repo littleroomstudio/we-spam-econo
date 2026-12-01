@@ -6,6 +6,8 @@
  * Primary Branch:     main
  * Description:        Block comment spam using a continuously-updated blocklist of 64,000+ known spam terms stored in a high-performance custom database table.
  * Version:            2.0.4
+ * Requires at least:  6.0
+ * Requires PHP:       8.3
  * Author:             Little Room
  * Author URI:         https://littleroom.studio
  * Text Domain:        we-spam-econo
@@ -1048,7 +1050,7 @@ class WSE_Core {
 // Instantiate the plugin.
 $wse_core = WSE_Core::get_instance();
 
-// Include debug helpers if in admin.
-if ( is_admin() ) {
+// Include debug helpers in admin and under WP-CLI (registers `wp wse`).
+if ( is_admin() || ( defined( 'WP_CLI' ) && WP_CLI ) ) {
 	require_once WSE_DIR . 'debug-helpers.php';
 }
