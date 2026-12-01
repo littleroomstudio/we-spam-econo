@@ -3,7 +3,7 @@ Contributors: boogah, norcross, grantsplorp
 Tags: comments, spam, blacklist
 Website Link: https://github.com/littleroomstudio/we-spam-econo
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.2
 Stable tag: 2.0.4
 Requires PHP: 8.3
 License: MIT
