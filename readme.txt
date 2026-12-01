@@ -4,7 +4,7 @@ Tags: comments, spam, blacklist
 Website Link: https://github.com/littleroomstudio/we-spam-econo
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 2.0.4
+Stable tag: 2.0.5
 Requires PHP: 8.3
 License: MIT
 License URI: https://opensource.org/licenses/MIT
@@ -141,7 +141,7 @@ function my_custom_blacklist_action( $action, $commentdata, $matched_term ) {
 
 == Changelog ==
 
-= Unreleased =
+= 2.0.5 =
 * Fixed: `wp wse` WP-CLI commands were never registered.
 * Added Requires at least and Requires PHP to the plugin header so WordPress enforces the minimum versions.
 * Tested up to WordPress 7.2.

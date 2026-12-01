@@ -5,7 +5,7 @@
  * GitHub Plugin URI:  https://github.com/littleroomstudio/we-spam-econo
  * Primary Branch:     main
  * Description:        Block comment spam using a continuously-updated blocklist of 64,000+ known spam terms stored in a high-performance custom database table.
- * Version:            2.0.4
+ * Version:            2.0.5
  * Requires at least:  6.0
  * Requires PHP:       8.3
  * Author:             Little Room
@@ -31,7 +31,7 @@ if ( ! defined( 'WSE_DIR' ) ) {
 }
 
 if ( ! defined( 'WSE_VER' ) ) {
-	define( 'WSE_VER', '2.0.4' );
+	define( 'WSE_VER', '2.0.5' );
 }
 
 /**
