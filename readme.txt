@@ -141,6 +141,11 @@ function my_custom_blacklist_action( $action, $commentdata, $matched_term ) {
 
 == Changelog ==
 
+= Unreleased =
+* Fixed: `wp wse` WP-CLI commands were never registered.
+* Added Requires at least and Requires PHP to the plugin header so WordPress enforces the minimum versions.
+* Tested up to WordPress 7.2.
+
 = 2.0.4 =
 * Added direct file access protection
 * Removed deprecated load_plugin_textdomain() call
